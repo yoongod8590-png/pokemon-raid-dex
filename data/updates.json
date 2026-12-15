@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-14T09:21:35+00:00",
-  "status": "ok",
+  "checked_at": "2026-12-15T15:16:33+00:00",
+  "status": "fetch_failed",
   "items": [
     {
       "title": "Pokemon Go December 2026 Events: Raids, Spotlight Hours, Pokemon Debuts, And More - GameSpot",
@@ -78,5 +78,5 @@
       "published": "Wed, 09 Dec 2026 22:12:53 GMT"
     }
   ],
-  "source": "Google News RSS search; headlines are unverified"
+  "source": "Previous cached search results; unverified"
 }
